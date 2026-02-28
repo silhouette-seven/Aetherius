@@ -1,0 +1,45 @@
+body {
+            font-family: 'Inter', sans-serif;
+            -ms-overflow-style: none; /* IE and Edge */
+            scrollbar-width: none; /* Firefox */
+        }
+        body::-webkit-scrollbar {
+            display: none; /* Chrome, Safari, and Opera */
+        }
+        .glowing-border {
+            box-shadow: 0 0 2px 0px rgba(96, 165, 250, 0.8), 0 0 5px 0px rgba(96, 165, 250, 0.6);
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .chat-bubble {
+            max-width: 90%;
+            padding: 12px 16px;
+            border-radius: 16px;
+            word-wrap: break-word;
+        }
+        .ai-bubble {
+            background-color: #1f2937; /* gray-800 */
+            border-bottom-left-radius: 4px;
+        }
+        .decision-card {
+            border-left-width: 4px;
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 8px;
+        }
+        .decision-buy { border-color: #4ade80; background-color: rgba(74, 222, 128, 0.1); }
+        .decision-hold { border-color: #facc15; background-color: rgba(250, 204, 21, 0.1); }
+        .decision-sell { border-color: #f87171; background-color: rgba(248, 113, 113, 0.1); }
+        /* Auto Mode Toggle CSS */
+        input:checked ~ .dot {
+          transform: translateX(100%);
+          background-color: #4ade80; /* green-400 */
+        }
+        input:checked ~ .block {
+            background-color: #374151; /* gray-700 */
+        }
